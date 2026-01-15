@@ -1,0 +1,73 @@
+HAi I am Amina MInna
+Student Studing in MA college
+I completed my degee at Iahia College
+
+Visualization: for line in lines: → words → longest word
+Your file (infile.txt):
+HAi I am Amina MInna
+Student Studing in MA college
+I completed my degee at Iahia College
+
+Step 1: Read lines into a list
+with open("infile.txt", "r") as f:
+    lines = f.readlines()
+
+
+lines becomes:
+
+lines = [
+ "HAi I am Amina MInna\n",
+ "Student Studing in MA college\n",
+ "I completed my degee at Iahia College\n"
+]
+
+Step 2: Loop over each line
+for line in lines:
+
+
+Iteration 1:
+line = "HAi I am Amina MInna\n"
+
+Iteration 2:
+line = "Student Studing in MA college\n"
+
+Iteration 3:
+line = "I completed my degee at Iahia College\n"
+
+Step 3: Split line into words
+words = line.split()
+
+Line	Words after split
+"HAi I am Amina MInna\n"	['HAi', 'I', 'am', 'Amina', 'MInna']
+
+"Student Studing in MA college\n"	['Student', 'Studing', 'in', 'MA', 'college']
+
+"I completed my degee at Iahia College\n"	['I', 'completed', 'my', 'degee', 'at', 'Iahia', 'College']
+
+Step 4: Check each word length
+for word in words:
+    if len(word) > len(longest_word):
+        longest_word = word
+
+
+How longest_word changes:
+
+Word	len(word)	longest_word
+HAi	3	HAi
+I	1	HAi
+am	2	HAi
+Amina	5	Amina
+MInna	5	Amina
+Student	7	Student
+Studing	7	Student
+in	2	Student
+MA	2	Student
+college	7	Student
+completed	9	completed
+degee	5	completed
+Iahia	5	completed
+College	7	completed
+
+✅ Final longest_word = "completed"
+
+Step 5: Result
